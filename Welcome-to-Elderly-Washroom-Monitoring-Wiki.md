@@ -40,7 +40,7 @@ This solution is also able to collect the number of times the elderly has gone t
 
 The information provided by the elderly themselves or anyone who helps to monitor the elderly will not be very accurate as elderly will tend to forget or could not be bothered to track the number of times and durations they go to the washroom. The person taking care of elderly will not be able to track him/her 24 hours as he/she still needs to at least go to sleep and going to washroom. The motion sensor will be able to collect data more accurately.
 
-![kibana](https://cloud.githubusercontent.com/assets/16329710/11873691/ed7e7210-a516-11e5-83b1-12ca34f859f2.jpg)
+![kibana](https://cloud.githubusercontent.com/assets/16329710/11874075/c49953ea-a518-11e5-923a-8942f70d57cf.jpg)
 _Kibana Dashboard showing data of the past 8 hours. (As shown above)_
 
 The dashboard is available for the family members, caregivers and even healthcare professionals to allow them to track and monitor trends and patterns over time that may be indicative of health or other complications after surgery or medications of the elderly. 
