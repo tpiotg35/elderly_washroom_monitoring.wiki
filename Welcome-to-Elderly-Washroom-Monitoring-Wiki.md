@@ -8,6 +8,12 @@ It is common for doctors to instruct the patient to record the frequency of goin
 
 About 70% of the accidents at home happened in the washroom especially to the elderly. 
 
+### _Challenges_
+
+Security camera is commonly being thought of when considering to monitor the activities at home.  However, most elderly see these remote monitoring devices as an intrusion of their privacy as they feel that they are being under constant surveillance.  Family members and caregivers cannot afford to monitor the elderly frequently.   It is a challenge to assure seniors’ safety without compromising their privacy or unnecessarily changing their lifestyle, but also able to alert the family members and caregivers when any abnormality is being detected. 
+
+The devices used must be cost efficient and affordable.
+
 Let's take a look at the Raspberry Pi and sensors setup.
 
 ![20151217_163226](https://cloud.githubusercontent.com/assets/16329710/11865297/18efb3c0-a4de-11e5-8557-30ce0dca2fc3.jpg)
