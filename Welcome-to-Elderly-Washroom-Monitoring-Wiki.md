@@ -19,16 +19,16 @@ The devices used must be cost efficient and affordable.
 Let's take a look at the Raspberry Pi and sensors setup.
 
 ![20151217_163226](https://cloud.githubusercontent.com/assets/16329710/11865297/18efb3c0-a4de-11e5-8557-30ce0dca2fc3.jpg)
-PIR Motion Sensor for sensing elderly going in and out of the washroom. (Shown above)
+PIR Motion Sensor for sensing elderly going in and out of the washroom. (As shown above)
 
 ![20151217_163017](https://cloud.githubusercontent.com/assets/16329710/11865681/8f91720a-a4e0-11e5-95a4-c0c16d33ee74.jpg)
-LED Light blinks when the threshold is reached. (Shown above)
+LED Light blinks when the threshold is reached. (As shown above)
 
 ![20151217_162738](https://cloud.githubusercontent.com/assets/16329710/11866786/3d237ce0-a4e8-11e5-92b4-159c447471b8.jpg)
-Buzzer sounds off when the threshold is reached. (Shown above)
+Buzzer sounds off when the threshold is reached. (As shown above)
 
 ![20151217_162550](https://cloud.githubusercontent.com/assets/16329710/11866839/7821d60c-a4e8-11e5-8e1a-b41b602bd962.jpg)
-Setup of Raspberry Pi + Grove Pi with all the sensors connected. (Shown above)
+Setup of Raspberry Pi + Grove Pi with all the sensors connected. (As shown above)
 
 ### _Service Definition_
 
@@ -39,6 +39,9 @@ The LED light and buzzer can be installed outside the main gate to alert the nei
 This solution is also able to collect the number of times the elderly has gone to the washroom, the time he/she spent in the washroom and sent the real time data to cloud for data analysis. 
 
 The information provided by the elderly themselves or anyone who helps to monitor the elderly will not be very accurate as elderly will tend to forget or could not be bothered to track the number of times and durations they go to the washroom. The person taking care of elderly will not be able to track him/her 24 hours as he/she still needs to at least go to sleep and going to washroom. The motion sensor will be able to collect data more accurately.
+
+![kibana](https://cloud.githubusercontent.com/assets/16329710/11873691/ed7e7210-a516-11e5-83b1-12ca34f859f2.jpg)
+Kibana Dashboard showing data of the past 8 hours. (As shown above)
 
 The dashboard is available for the family members, caregivers and even healthcare professionals to allow them to track and monitor trends and patterns over time that may be indicative of health or other complications after surgery or medications of the elderly. 
 
