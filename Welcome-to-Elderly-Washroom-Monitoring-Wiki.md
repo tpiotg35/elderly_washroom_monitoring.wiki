@@ -1,6 +1,6 @@
 ## **Welcome to Elderly Washroom Monitoring Wiki!**
 
-Let's take a look at the setup of sensors and Raspberry Pi.
+Let's take a look at the setup the Raspberry Pi and sensors.
 
 ![20151217_163226](https://cloud.githubusercontent.com/assets/16329710/11865297/18efb3c0-a4de-11e5-8557-30ce0dca2fc3.jpg)
 PIR Motion Sensor for sensing elderly going in and out of the washroom. (Shown above)
