@@ -8,3 +8,6 @@ LED Light blinks when the threshold is reached. (Shown above)
 
 ![20151217_162738](https://cloud.githubusercontent.com/assets/16329710/11866786/3d237ce0-a4e8-11e5-92b4-159c447471b8.jpg)
 Buzzer sounds off when the threshold is reached. (Shown above)
+
+![20151217_162550](https://cloud.githubusercontent.com/assets/16329710/11866839/7821d60c-a4e8-11e5-8e1a-b41b602bd962.jpg)
+Setup of Raspberry Pi + Grove Pi with all the sensors connected. (Shown above)
