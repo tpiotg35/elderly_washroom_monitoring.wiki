@@ -14,6 +14,8 @@ Security camera is commonly being thought of when considering to monitor the act
 
 The devices used must be cost efficient and affordable.
 
+### _Device Setup_
+
 Let's take a look at the Raspberry Pi and sensors setup.
 
 ![20151217_163226](https://cloud.githubusercontent.com/assets/16329710/11865297/18efb3c0-a4de-11e5-8557-30ce0dca2fc3.jpg)
