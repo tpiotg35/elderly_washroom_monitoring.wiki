@@ -29,3 +29,23 @@ Buzzer sounds off when the threshold is reached. (Shown above)
 
 ![20151217_162550](https://cloud.githubusercontent.com/assets/16329710/11866839/7821d60c-a4e8-11e5-8e1a-b41b602bd962.jpg)
 Setup of Raspberry Pi + Grove Pi with all the sensors connected. (Shown above)
+
+### _Service Definition_
+
+A motion sensor is installed near the door / door frame of the washroom to monitor the movement of the elderly staying alone at home. If there is any abnormality such as, the elderly not coming out of the washroom after a long period of time, no movement detected at all after a period of time, or have visited the washroom too many times, an alert will be sent to the family members or caregivers. 
+
+The LED light and buzzer can be installed outside the main gate to alert the neighbours when an emergency situation arises. 
+
+This solution is also able to collect the number of times the elderly has gone to the washroom, the time he/she spent in the washroom and sent the real time data to cloud for data analysis. 
+
+The information provided by the elderly themselves or anyone who helps to monitor the elderly will not be very accurate as elderly will tend to forget or could not be bothered to track the number of times and durations they go to the washroom. The person taking care of elderly will not be able to track him/her 24 hours as he/she still needs to at least go to sleep and going to washroom. The motion sensor will be able to collect data more accurately.
+
+The dashboard is available for the family members, caregivers and even healthcare professionals to allow them to track and monitor trends and patterns over time that may be indicative of health or other complications after surgery or medications of the elderly. 
+
+Many elderly folk are resistant to other living arrangements. They have gotten used to living alone for so many years, they wouldn’t want any changes.  This application using a simple motion sensor mounting somewhere near the washroom. It does not require the elderly to wear any devices or pressing any button, no change in lifestyle is required.
+
+The privacy of the elderly will not be invaded as no surveillance camera is required.
+
+The cost of deploying the system is very affordable. The cost involved will be a one-time cost for the devices to be deployed which includes a Raspberry Pi with a PIR motion sensor and a monthly subscription fee for the web services. This solution will be very suitable for elderly who is independent and requires minimum supervision. The cost will be much lower compared to hiring a domestic helper or engaging someone to monitor the elderly just to monitor his/her washroom patterns. 
+
+In terms of market value, as Singapore will have around 900,000 elderly aged 65 and above in 2030. The proposed solution will be a great help to the family members and caregivers if it is implemented successfully.
