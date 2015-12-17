@@ -1,6 +1,12 @@
 ## **Welcome to Elderly Washroom Monitoring Wiki!**
 
+### _Problems_
 
+In Singapore, the number of old people aged 65 and above who lives alone has nearly tripled over the last 15 years to 42,100 last year, up from 14,500 in year 2000. The number of elderly people living alone is likely to increase to 83,000 by year 2030. This number does not include seniors who are left alone at home when their children head out for work in the day.
+
+It is common for doctors to instruct the patient to record the frequency of going to the washroom after surgery or on certain medication in order to detect any complications. Most elderly will not be able to remember the frequency of washroom visits or they might not even bother to keep track of it.  If the family members or caregivers ask them, they might also get annoyed and just provide inaccurate information.
+
+About 70% of the accidents at home happened in the washroom especially to the elderly. 
 
 Let's take a look at the Raspberry Pi and sensors setup.
 
